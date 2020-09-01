@@ -1,4 +1,3 @@
-1. Typesetting	 	 
 Rule 1.1 A program block is indented by four spaces.	SAVE_INITIAL_INDENTS_FORMATTING	autoformatting
 Rule 1.2 Do not simultaneously use spaces and tabs.	SAVE_INITIAL_INDENTS_FORMATTING	autoformatting
 Rule 1.3 Tabs in new projects must be replaced with spaces.	SAVE_INITIAL_INDENTS_FORMATTING	autoformatting
